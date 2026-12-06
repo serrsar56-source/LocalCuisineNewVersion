@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/color_background" android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:minHeight="600dp"
+        android:orientation="vertical" android:padding="@dimen/spacing_large">
+
+        <TextView android:id="@+id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textColor="@color/color_primary" android:textSize="36sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tv_tagline" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/login_tagline" android:textColor="@color/color_text_muted" android:textSize="14sp"/>
+
+        <EditText android:id="@+id/et_name" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_medium" android:background="@drawable/bg_card" android:hint="@string/login_name_hint"
+            android:inputType="textPersonName|textCapWords" android:minHeight="48dp" android:padding="12dp" android:visibility="gone"/>
+        <EditText android:id="@+id/et_email" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_small" android:background="@drawable/bg_card" android:hint="@string/login_email_hint"
+            android:inputType="textEmailAddress" android:minHeight="48dp" android:padding="12dp"/>
+        <EditText android:id="@+id/et_password" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_small" android:background="@drawable/bg_card" android:hint="@string/login_password_hint"
+            android:inputType="textPassword" android:minHeight="48dp" android:padding="12dp"/>
+
+        <RadioGroup android:id="@+id/rg_role" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_small" android:orientation="horizontal" android:visibility="gone">
+            <RadioButton android:id="@+id/rb_client" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                android:checked="true" android:text="@string/register_role_client"/>
+            <RadioButton android:id="@+id/rb_cook" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                android:text="@string/register_role_cook"/>
+        </RadioGroup>
+
+        <TextView android:id="@+id/tv_error" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="" android:textColor="@color/color_error" android:textSize="13sp" android:visibility="gone"/>
+        <ProgressBar android:id="@+id/pb_loading" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:visibility="gone"/>
+
+        <Button android:id="@+id/btn_login" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="@dimen/spacing_medium" android:text="@string/login_button" android:textAllCaps="false"
+            app:backgroundTint="@color/color_primary" app:cornerRadius="14dp"/>
+        <TextView android:id="@+id/tv_switch_mode" android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginTop="@dimen/spacing_small" android:gravity="center" android:text="@string/login_switch_to_register"
+            android:textColor="@color/color_primary" android:textSize="14sp" android:textStyle="bold"/>
+        <Button android:id="@+id/btn_demo" android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="@string/login_demo" android:textAllCaps="false" android:textColor="@color/color_text_muted"
+            style="@style/Widget.MaterialComponents.Button.TextButton"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_orders" android:title="@string/menu_orders"/>
+    <item android:id="@+id/action_new_dish" android:title="@string/menu_new_dish"/>
+    <item android:id="@+id/action_logout" android:title="@string/menu_logout"/>
+</menu>

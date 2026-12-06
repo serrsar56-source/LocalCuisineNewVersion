@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primary">#B23A15</color>
+    <color name="color_primary_dark">#8E2C0F</color>
+    <color name="color_background">#FFF8F1</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_variant">#F3E6D9</color>
+    <color name="color_outline">#EADBCB</color>
+    <color name="color_placeholder">#EBCFB2</color>
+    <color name="color_text">#2B2B2B</color>
+    <color name="color_text_muted">#6B5B52</color>
+    <color name="color_success">#2F6B4F</color>
+    <color name="color_error">#B3261E</color>
+    <color name="color_warning_light">#FDE8D8</color>
+    <color name="color_warning_dark">#8A4B00</color>
+    <color name="ic_launcher_background">#B23A15</color>
+</resources>

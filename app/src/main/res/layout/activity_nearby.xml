@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/color_background" android:orientation="vertical"
+    android:padding="@dimen/spacing_medium">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/btn_back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_back" android:src="@drawable/ic_back"/>
+        <TextView android:id="@+id/tv_screen_title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/nearby_title" android:textSize="20sp" android:textColor="@color/color_text" android:textStyle="bold" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:orientation="horizontal">
+        <TextView android:id="@+id/tv_radius_label" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:text="@string/nearby_radius_label" android:textSize="14sp" android:textColor="@color/color_text_muted" android:layout_weight="1"/>
+        <TextView android:id="@+id/tv_radius" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="5 km" android:textSize="14sp" android:textColor="@color/color_primary" android:textStyle="bold" />
+    </LinearLayout>
+    <SeekBar android:id="@+id/sb_radius" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tv_message" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="13sp" android:textColor="@color/color_text_muted" android:layout_marginBottom="8dp"/>
+    <ProgressBar android:id="@+id/pb_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:visibility="gone"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_nearby" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>

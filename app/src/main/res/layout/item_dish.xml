@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_card" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+    <ImageView android:id="@+id/iv_dish_photo" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="@string/detail_photo_desc" android:scaleType="centerCrop" android:src="@drawable/img_dish_placeholder"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tv_dish_name" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="16sp" android:textColor="@color/color_text" android:textStyle="bold" />
+        <TextView android:id="@+id/tv_dish_cook" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="12sp" android:textColor="@color/color_text_muted" />
+        <TextView android:id="@+id/tv_dish_distance" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="12sp" android:textColor="@color/color_text_muted" />
+        <TextView android:id="@+id/tv_dish_price" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="16sp" android:textColor="@color/color_primary" android:textStyle="bold" />
+    </LinearLayout>
+    <ImageButton android:id="@+id/btn_favorite" android:layout_width="44dp" android:layout_height="44dp" android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/detail_favorite_desc" android:src="@drawable/ic_favorite"/>
+</LinearLayout>
